@@ -1,34 +1,61 @@
-## [Topo](https://github.com/TymonDomanko/Topo-Blazor/wiki)
-### [Login](https://github.com/TymonDomanko/Topo-Blazor/wiki/Login)
-### [Home](https://github.com/TymonDomanko/Topo-Blazor/wiki/Home-Page)
-### [Members](https://github.com/TymonDomanko/Topo-Blazor/wiki/Members)
-### [Program](https://github.com/TymonDomanko/Topo-Blazor/wiki/Program)
-### [OAS](https://github.com/TymonDomanko/Topo-Blazor/wiki/OAS)
-### [OAS Progress](https://github.com/TymonDomanko/Topo-Blazor/wiki/OAS-Progress)
-### [SIA](https://github.com/TymonDomanko/Topo-Blazor/wiki/SIA)
-### [SIA Progress](https://github.com/TymonDomanko/Topo-Blazor/wiki/SIA-Progress)
-### [Milestone](https://github.com/TymonDomanko/Topo-Blazor/wiki/Milestone)
-### [Milestone Progress](https://github.com/TymonDomanko/Topo-Blazor/wiki/Milestone-Progress)
-### [Additional Awards](https://github.com/TymonDomanko/Topo-Blazor/wiki/Additional-Awards)
-### [Ready to Submit](https://github.com/TymonDomanko/Topo-Blazor/wiki/Ready-to-Submit)
-### [Logbook](https://github.com/TymonDomanko/Topo-Blazor/wiki/Logbook)
-### [Wallchart](https://github.com/TymonDomanko/Topo-Blazor/wiki/Wallchart)
-### [Attendance](https://github.com/TymonDomanko/Topo-Blazor/wiki/Attendance)
-### [Approvals](https://github.com/TymonDomanko/Topo-Blazor/wiki/Approvals)
-### [Pending Approvals](https://github.com/TymonDomanko/Topo-Blazor/wiki/Pending-Approvals)
-### [Mass Awarding](https://github.com/TymonDomanko/Topo-Blazor/wiki/Mass-Awarding)
-### [Backup](https://github.com/TymonDomanko/Topo-Blazor/wiki/Backup-Restore)
-### [Personal Progress](https://github.com/TymonDomanko/Topo-Blazor/wiki/Personal-Progress)
-### [Personal Progress Details](https://github.com/TymonDomanko/Topo-Blazor/wiki/Personal-Progress-Details)
-### [Scouting History (member)](https://github.com/TymonDomanko/Topo-Blazor/wiki/Scouting-History-Member)
-### [Scouting History (unit)](https://github.com/TymonDomanko/Topo-Blazor/wiki/Scouting-History-Unit)
-### [Section/Group Report](https://github.com/TymonDomanko/Topo-Blazor/wiki/Section-Group-Report)
-### [Badge Order](https://github.com/TymonDomanko/Topo-Blazor/wiki/Badge-Order)
-### [Stock Planner](https://github.com/TymonDomanko/Topo-Blazor/wiki/Stock-Planner)
-### [Patrol Planner](https://github.com/TymonDomanko/Topo-Blazor/wiki/Patrol-Planner)
-### [Sign In Sheet](https://github.com/TymonDomanko/Topo-Blazor/wiki/Sign-In-Sheet)
-### [Program Ideas](https://github.com/TymonDomanko/Topo-Blazor/wiki/Program-Ideas)
-### [Proposed Activities](https://github.com/TymonDomanko/Topo-Blazor/wiki/Proposed-Activities)
-### [Program Builder](https://github.com/TymonDomanko/Topo-Blazor/wiki/Program-Builder)
-### [Settings](https://github.com/TymonDomanko/Topo-Blazor/wiki/Settings)
-### [Debug Logs](https://github.com/TymonDomanko/Topo-Blazor/wiki/Debug-Logs)
+**[Topo help](Home)**
+
+- [Youth help](Youth-Home)
+
+**[Leader help](Leader-Home)**
+
+- [Home page](Home-Page)
+
+*Basecamp*
+
+- [SIA](SIA)
+- [SIA Progress](SIA-Progress)
+- [OAS](OAS)
+- [OAS Progress](OAS-Progress)
+- [Milestone](Milestone)
+- [Milestone Progress](Milestone-Progress)
+- [Additional Awards](Additional-Awards)
+- [Logbook](Logbook)
+- [Personal Progress](Personal-Progress)
+- [Progress details](Personal-Progress-Details)
+
+*Approvals*
+
+- [Approvals](Approvals)
+- [Pending Approvals](Pending-Approvals)
+- [Mass awarding](Mass-Awarding)
+
+*Members*
+
+- [Members](Members)
+- [Patrol Planner](Patrol-Planner)
+
+*Programming*
+
+- [Program](Program)
+- [Program Ideas](Program-Ideas)
+- [Proposed Activities](Proposed-Activities)
+- [Program Builder](Program-Builder)
+- [Sign In Sheet](Sign-In-Sheet)
+- [Attendance](Attendance)
+
+*Group Life*
+
+- [Wallchart](Wallchart)
+- [Ready to Submit](Ready-to-Submit)
+- [Section/Group Report](Section-Group-Report)
+- [Unit History](Scouting-History-Unit)
+- [Scouting History](Scouting-History-Member)
+- [Badge Order](Badge-Order)
+
+*Settings*
+
+- [Settings](Settings)
+- [Debug Logs](Debug-Logs)
+
+**How Topo works**
+
+- [The big picture](How-Topo-Works)
+- [Kept data](Kept-Data)
+- [Changes to Terrain](Changes-to-Terrain)
+- [How Topo counts](How-Topo-Counts)
