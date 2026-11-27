@@ -1,61 +1,33 @@
-**[Topo help](Home)**
+### [Topo help](Home)<br>[Youth help](Youth-Home)
 
-- [Youth help](Youth-Home)
+## [Leader help](Leader-Home)
 
-**[Leader help](Leader-Home)**
+### [Home page](Home-Page)
 
-- [Home page](Home-Page)
+## Basecamp
 
-*Basecamp*
+### [SIA](SIA)<br>[SIA Progress](SIA-Progress)<br>[OAS](OAS)<br>[OAS Progress](OAS-Progress)<br>[Milestone](Milestone)<br>[Milestone Progress](Milestone-Progress)<br>[Additional Awards](Additional-Awards)<br>[Logbook](Logbook)<br>[Personal Progress](Personal-Progress)<br>[Progress details](Personal-Progress-Details)
 
-- [SIA](SIA)
-- [SIA Progress](SIA-Progress)
-- [OAS](OAS)
-- [OAS Progress](OAS-Progress)
-- [Milestone](Milestone)
-- [Milestone Progress](Milestone-Progress)
-- [Additional Awards](Additional-Awards)
-- [Logbook](Logbook)
-- [Personal Progress](Personal-Progress)
-- [Progress details](Personal-Progress-Details)
+## Approvals
 
-*Approvals*
+### [Approvals](Approvals)<br>[Pending Approvals](Pending-Approvals)<br>[Mass awarding](Mass-Awarding)
 
-- [Approvals](Approvals)
-- [Pending Approvals](Pending-Approvals)
-- [Mass awarding](Mass-Awarding)
+## Members
 
-*Members*
+### [Members](Members)<br>[Patrol Planner](Patrol-Planner)
 
-- [Members](Members)
-- [Patrol Planner](Patrol-Planner)
+## Programming
 
-*Programming*
+### [Program](Program)<br>[Program Ideas](Program-Ideas)<br>[Proposed Activities](Proposed-Activities)<br>[Program Builder](Program-Builder)<br>[Sign In Sheet](Sign-In-Sheet)<br>[Attendance](Attendance)
 
-- [Program](Program)
-- [Program Ideas](Program-Ideas)
-- [Proposed Activities](Proposed-Activities)
-- [Program Builder](Program-Builder)
-- [Sign In Sheet](Sign-In-Sheet)
-- [Attendance](Attendance)
+## Group Life
 
-*Group Life*
+### [Wallchart](Wallchart)<br>[Ready to Submit](Ready-to-Submit)<br>[Section/Group Report](Section-Group-Report)<br>[Unit History](Scouting-History-Unit)<br>[Scouting History](Scouting-History-Member)<br>[Badge Order](Badge-Order)
 
-- [Wallchart](Wallchart)
-- [Ready to Submit](Ready-to-Submit)
-- [Section/Group Report](Section-Group-Report)
-- [Unit History](Scouting-History-Unit)
-- [Scouting History](Scouting-History-Member)
-- [Badge Order](Badge-Order)
+## Settings
 
-*Settings*
+### [Settings](Settings)<br>[Debug Logs](Debug-Logs)
 
-- [Settings](Settings)
-- [Debug Logs](Debug-Logs)
+## How Topo works
 
-**How Topo works**
-
-- [The big picture](How-Topo-Works)
-- [Kept data](Kept-Data)
-- [Changes to Terrain](Changes-to-Terrain)
-- [How Topo counts](How-Topo-Counts)
+### [The big picture](How-Topo-Works)<br>[Kept data](Kept-Data)<br>[Changes to Terrain](Changes-to-Terrain)<br>[How Topo counts](How-Topo-Counts)
