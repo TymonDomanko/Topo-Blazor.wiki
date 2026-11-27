@@ -6,38 +6,53 @@ Plan a term's program: collect ideas, drag them onto section nights, print the r
 
 Choose your unit in **Select Unit**. Your draft is saved in this browser, one for each unit.
 
+The program is made in four stages. Press a stage at the top to jump to it, or use **Back** and **Next** at the foot of each.
+
 ## 1. Set up
 
-![The set up panels](images/Program-Builder/1-setup.png)
+![The set up stage](images/Program-Builder/1-setup.png)
 
-1. The program's **Title**, section night, start date and end date.
-2. **Find night and times from the calendar** fills them in from past events.
-3. **Add a break** for dates with no section nights.
-4. **Usual times**, and the usual location, leader in charge and challenge area.
-5. **Duty patrols:** drag to set the order they take turns. **Continue from Terrain** starts with the patrol after the last one on duty there.
+1. The four stages. **Plan the Program** shows how many nights are planned.
+2. The program's **Title**, section night, start date and end date.
+3. **Usual times**, and the usual location, leader in charge and challenge area. The section night and times are found from the unit's calendar when you first open the unit.
+4. **Duty patrols:** drag to set the order they take turns. **Continue from Terrain** starts with the patrol after the last one on duty there.
+5. **Next: Plan the Program**.
 
-## 2. Plan the program
+## 2. Plan the Program
 
-![Ideas and section nights](images/Program-Builder/2-plan.png)
-
-1. **Challenge areas** shows how balanced the program is.
-2. Add camps, hikes, weekend and other activities with their own dates. One without a date is not in the program yet.
-3. **Ideas:** add your own. Youth proposals from Terrain appear here too. Drag an idea onto a night.
-4. A night. Drag its handle to move or swap it, or back to the ideas to remove it. Tick **Skip** if it is not running.
-
-Terrain needs at least one part of the **Scout Method** for each activity it is sent. **Locations and contacts** holds addresses and leader details for the printed program.
-
-## 3. Make the program
-
-![The finished program and its buttons](images/Program-Builder/3-program.png)
+![The planning stage](images/Program-Builder/2-plan.png)
 
 1. **Refresh from Terrain**.
+2. **Challenge areas** shows how balanced the program is.
+3. Add camps, hikes, weekend and other activities with their own dates. One without a date is not in the program yet.
+4. **Breaks:** dates with no section nights.
+5. **Ideas:** add your own. Youth proposals from Terrain appear here too.
+6. A night. Drag an idea onto it. Tick **Skip** if it is not running.
+
+To move a planned activity, pick up its night anywhere on the card and drop it on another night, which swaps the two. Drop it back on the ideas to take it off. The page scrolls when you drag near its top or bottom.
+
+Terrain needs at least one part of the **Scout Method** for each activity it is sent.
+
+## 3. Locations and contacts
+
+![The locations and contacts stage](images/Program-Builder/3-locations.png)
+
+1. **Locations** and their addresses.
+2. **Contacts:** leaders, with their position and email.
+
+Both can be printed with the program.
+
+## 4. The program
+
+![The finished program and its buttons](images/Program-Builder/4-program.png)
+
+1. Download as **pdf**, **xlsx** or **Word (docx)**.
 2. **Push to Terrain** shows what would be sent.
-3. Download as **pdf**, **xlsx** or **Word (docx)**.
+3. **Show** chooses what is printed. The preview underneath follows it.
 
-## 4. Send it to Terrain
+## 5. Send it to Terrain
 
-![What will be added to Terrain](images/Program-Builder/4-push.png)
+![What will be added to Terrain](images/Program-Builder/5-push.png)
 
 1. Read what will be added or changed. **Left alone** lists what will not be sent, and why.
 2. **Cancel** goes back.
@@ -47,13 +62,13 @@ Terrain needs at least one part of the **Scout Method** for each activity it is 
 
 | Button | What it does |
 |---|---|
-| Find night and times from the calendar | Fills in the section night and usual times from past events |
-| Add a break | Dates with no section nights |
+| Back and Next | Move between the stages |
 | Continue from Terrain | Starts the duty patrols after the last one on duty in Terrain |
+| Refresh from Terrain | Reads the calendar and proposals again and fills in what is new |
 | Add a camp, hike, weekend activity or other activity | An activity with its own dates |
+| Add a break | Dates with no section nights |
 | Add idea | Adds your own idea to drag onto a night |
 | Skip | Marks a night that is not running |
-| Refresh from Terrain | Reads the calendar and proposals again and fills in what is new |
 | Push to Terrain | Shows what would be added or changed, then sends it when you confirm |
 | Delete from Terrain | Cancels that activity in Terrain, after asking |
 | Clear | Empties the draft: see below |
